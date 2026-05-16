@@ -1,0 +1,32 @@
+# Local environment and caches
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large local datasets
+dataset/**/*.csv
+!dataset/clustering/
+!dataset/clustering/README.md
+!dataset/clustering/clusteringmidterm.csv
+
+# Non-clustering assignment folders kept locally, not part of this repository
+regression/
+fraud_detection/
+dataset/regression/
+dataset/fraud_detection/
+
+# Old or non-final generated artifacts
+fraud_detection/mlruns/
+fraud_detection/notebook_outputs/
+fraud_detection/notebook_outputs_50k/
+regression/notebook_outputs_regression/
+
+# Runtime logs
+*.pid
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

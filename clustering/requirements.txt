@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+optuna
+mlflow
+joblib
+jupyter
+nbconvert

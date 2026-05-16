@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ardik/SURAT%20BENCI/SMT%206/MATKUL/DeepLearning/UTS/clustering/mlruns_clustering/536943627315745631/models/m-c85bf9373fd24443843a5a66fd1d5d2d/artifacts
+creation_timestamp: 1778926260092
+experiment_id: '536943627315745631'
+last_updated_timestamp: 1778926265919
+model_id: m-c85bf9373fd24443843a5a66fd1d5d2d
+model_type: null
+name: final_kmeans_model
+source_run_id: a62397d74f754f34beee1f488f5666ae
+status: 2
+status_message: null

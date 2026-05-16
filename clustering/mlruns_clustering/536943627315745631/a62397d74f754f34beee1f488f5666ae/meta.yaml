@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ardik/SURAT%20BENCI/SMT%206/MATKUL/DeepLearning/UTS/clustering/mlruns_clustering/536943627315745631/a62397d74f754f34beee1f488f5666ae/artifacts
+end_time: 1778926266045
+entry_point_name: ''
+experiment_id: '536943627315745631'
+lifecycle_stage: active
+run_id: a62397d74f754f34beee1f488f5666ae
+run_name: final_kmeans_customer_clustering
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778926259878
+status: 3
+tags: []
+user_id: ardik
